@@ -1,10 +1,5 @@
 # User
 
-
-**Date Created: 2026-05-11**
-
-**Date Updated:**
-
 ---
 
 ## Purpose
