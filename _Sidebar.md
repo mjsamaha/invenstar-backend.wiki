@@ -11,7 +11,7 @@
 * [UserRole & Permissions](UserRole-&-Permission)
 * [UserRepository](UserRepository)
 * [UserService](UserService)
-* [UserServiceImplementation](UserServiceImpl)
+* [UserServiceImplementation](UserServiceImplementation)
 * [UserDetailsServiceImpl](UserDetailsServiceImpl)
 * [RefreshToken](RefreshToken)
 * [RefreshTokenRepository](RefreshTokenRepository)
