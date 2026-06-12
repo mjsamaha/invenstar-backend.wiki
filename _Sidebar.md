@@ -11,18 +11,18 @@
 * [UserRole & Permissions](UserRole-&-Permission)
 * [UserRepository](UserRepository)
 * [UserService](UserService)
-* [UserServiceImpl](UserServiceImpl)
+* [UserServiceImplementation](UserServiceImpl)
 * [UserDetailsServiceImpl](UserDetailsServiceImpl)
 * [RefreshToken](RefreshToken)
 * [RefreshTokenRepository](RefreshTokenRepository)
 
 ### 🔐 Auth Package
-* [AuthService](AuthService)
-* [AuthController](AuthController)
+* [AuthenticationService](AuthenticationService)
+* [AuthenticationController](AuthenticationController)
 * [RefreshTokenService](RefreshTokenService)
 * [DTOs](DTOs)
 
 ### ⚙️ Config Package
 * [JwtService](JwtService)
-* [JwtAuthFilter](JwtAuthFilter)
+* [JwtAuthenticationFilter](JwtAuthenticationFilter)
 * [SecurityConfig](SecurityConfig)
