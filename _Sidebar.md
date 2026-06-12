@@ -8,7 +8,7 @@
 
 ### 👤 User Package
 * [User](User)
-* [UserRole & Permission](UserRole-&-Permission)
+* [UserRole & Permissions](UserRole-&-Permission)
 * [UserRepository](UserRepository)
 * [UserService](UserService)
 * [UserServiceImpl](UserServiceImpl)
